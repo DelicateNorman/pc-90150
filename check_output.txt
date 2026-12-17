@@ -1,0 +1,11 @@
+field order 8 inner length 8 max absolute bias 1/4
+field order 8 inner length 400 max absolute bias 1/4
+evaluation branch on 5-cycle: primary baseline passed
+all labelled graphs n=2..4 at k=1..n, h=2: eligible 225 ineligible 59
+n,k,h 5 2 1 settings 243 gap 1064515/2097152
+n,k,h 6 1 0 settings 5 gap 197/300
+n,k,h 6 3 1 settings 729 gap 4481763/8388608
+n,k,h 5 2 1 settings 243 gap 264573/524288
+n,k,h 6 2 2 settings 729 gap 17439005/33554432
+rejected five bad protocols, including the exact half-gap boundary
+414 syndrome checks of pivots and compatible-extension counts
